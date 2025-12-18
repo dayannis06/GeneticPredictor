@@ -1,0 +1,14 @@
+/Users/dduarte/Projects/CSharp/PracticeWeek8/bin/Debug/net9.0/PracticeWeek8
+/Users/dduarte/Projects/CSharp/PracticeWeek8/bin/Debug/net9.0/PracticeWeek8.deps.json
+/Users/dduarte/Projects/CSharp/PracticeWeek8/bin/Debug/net9.0/PracticeWeek8.runtimeconfig.json
+/Users/dduarte/Projects/CSharp/PracticeWeek8/bin/Debug/net9.0/PracticeWeek8.dll
+/Users/dduarte/Projects/CSharp/PracticeWeek8/bin/Debug/net9.0/PracticeWeek8.pdb
+/Users/dduarte/Projects/CSharp/PracticeWeek8/obj/Debug/net9.0/PracticeWeek8.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dduarte/Projects/CSharp/PracticeWeek8/obj/Debug/net9.0/PracticeWeek8.AssemblyInfoInputs.cache
+/Users/dduarte/Projects/CSharp/PracticeWeek8/obj/Debug/net9.0/PracticeWeek8.AssemblyInfo.cs
+/Users/dduarte/Projects/CSharp/PracticeWeek8/obj/Debug/net9.0/PracticeWeek8.csproj.CoreCompileInputs.cache
+/Users/dduarte/Projects/CSharp/PracticeWeek8/obj/Debug/net9.0/PracticeWeek8.dll
+/Users/dduarte/Projects/CSharp/PracticeWeek8/obj/Debug/net9.0/refint/PracticeWeek8.dll
+/Users/dduarte/Projects/CSharp/PracticeWeek8/obj/Debug/net9.0/PracticeWeek8.pdb
+/Users/dduarte/Projects/CSharp/PracticeWeek8/obj/Debug/net9.0/PracticeWeek8.genruntimeconfig.cache
+/Users/dduarte/Projects/CSharp/PracticeWeek8/obj/Debug/net9.0/ref/PracticeWeek8.dll
